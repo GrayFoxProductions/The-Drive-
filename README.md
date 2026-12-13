@@ -4,5 +4,5 @@ First python made game
 #### In project folder directory, type in terminal to download:
 1) `pip install datetime`
 2) `pip install pygame-ce`
-3) Install *Git* for Windows
+3) Install **Git** for Windows
 4) `git clone https://github.com/GrayFoxProductions/The Drive.git`
