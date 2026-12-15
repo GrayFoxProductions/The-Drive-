@@ -1,6 +1,5 @@
 <p align="center"><img src="titlescreen.png"></p>  
-
-<p align="center">The Drive</p>  
+# The Drive
 My first python made game.
 
 
