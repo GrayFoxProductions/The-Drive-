@@ -2,7 +2,7 @@
 
 <p align="center">The Drive</p>  
 My first python made game.
-<p align="center"><img src="titlescreen.png"></p>  
+
 
 
 #### In project folder directory, type in terminal to download:
