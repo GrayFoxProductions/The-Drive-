@@ -1,7 +1,7 @@
 <p align="center"><img src="titlescreen.png"></p>  
 
-## The Drive
-An interactive Cghoose Your Own Adventure&trade; style game designed with Python.
+# The Drive
+An interactive Choose Your Own Adventure&trade; style game designed with Python.
 
 #### Prerequisites  
 1) `pip install datetime`
