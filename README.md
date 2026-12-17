@@ -1,7 +1,7 @@
 <p align="center"><img src="titlescreen.png"></p>  
 
 # The Drive  
-My first python made game. E
+An interactive Choose Your Own Adventure&trade; style game designed with Python.
 
 
 
