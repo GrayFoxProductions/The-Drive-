@@ -5,7 +5,7 @@ An interactive Choose Your Own Adventure&trade; style game designed with Python.
 
 
 
-#### In project folder directory, type in terminal to download:
+#### Game install instructions
 1) `pip install datetime`
 2) `pip install pygame-ce`
 3) Install **Git** for Windows
