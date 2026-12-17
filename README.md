@@ -1,6 +1,6 @@
 <p align="center"><img src="titlescreen.png"></p>  
 
-<h2 align="center">The Drive</h2>
+<h1 align="center">The Drive</h1>
 An interactive Cghoose Your Own Adventure&trade; style game designed with Python.
 
 #### Prerequisites  
