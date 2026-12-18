@@ -10,3 +10,4 @@ An interactive Choose Your Own Adventure&trade; style game designed with Python.
 #### Game Install Instructions  
 4) `git clone https://github.com/GrayFoxProductions/The-Drive-.git` in terminal to copy the game files
 5) `python "Project 1 The Drive".py` in terminal to run the game
+:bulb: Be sure to maximize the Command Prompt window to view the game properly.
