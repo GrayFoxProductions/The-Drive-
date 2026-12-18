@@ -2,7 +2,7 @@
 
 # The Drive
 
-An interactive Choose Your Own Adventure&trade; 🏁🚦:blue_car: style game designed with Python.
+An interactive Choose Your Own Adventure&trade; 🏁🚦🚙 style game designed with Python.
 
 #### Prerequisites  
 1) `pip install datetime` in terminal to install datetime module used by game
