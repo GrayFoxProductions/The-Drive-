@@ -1,6 +1,7 @@
 <p align="center"><img src="titlescreen.png"></p>  
 
 # The Drive
+🏁     🚦🚗
 An interactive Choose Your Own Adventure&trade; style game designed with Python.
 
 #### Prerequisites  
